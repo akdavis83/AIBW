@@ -1,0 +1,30 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "overall_pacing": "fast|moderate|slow|variable",
+  "emotional_journey": "",
+  "tension_curve": [
+    {
+      "chapter": 0,
+      "planned_intensity": 0.0,
+      "emotional_type": "",
+      "pacing_notes": ""
+    }
+  ],
+  "reader_breathing_points": [
+    {
+      "chapter": 0,
+      "description": "",
+      "function": "recovery|false_relief|quiet_before_storm"
+    }
+  ],
+  "chapter_rhythm_plan": [
+    {
+      "chapter": 0,
+      "rhythm_phase": "early|middle|late",
+      "dominant_emotion": "",
+      "scene_density": "sparse|moderate|dense",
+      "pacing_note": ""
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UE4 Character Bible Schema",
+  "description": "Schema for validating the character bible artifact in Ultimate Engine 4.0",
+  "type": "object",
+  "required": ["schema_version", "characters"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^4\\.0\\.\\d+$" },
+    "last_updated": { "type": "string" },
+    "characters": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["role", "static_layer", "voice_fingerprint", "relationship_web", "arc_plan"],
+        "properties": {
+          "role": { "type": "string", "enum": ["protagonist", "antagonist", "supporting", "minor"] },
+          "static_layer": {
+            "type": "object",
+            "required": ["archetype", "bio", "physical_description", "traits", "the_lie", "the_truth", "the_wound", "the_ghost", "the_want", "the_need", "fatal_flaw", "strength"],
+            "properties": {
+              "archetype": { "type": "string" },
+              "bio": { "type": "string" },
+              "physical_description": { "type": "string" },
+              "traits": { "type": "array", "items": { "type": "string" } },
+              "the_lie": { "type": "string" },
+              "the_truth": { "type": "string" },
+              "the_wound": { "type": "string" },
+              "the_ghost": { "type": "string" },
+              "the_want": { "type": "string" },
+              "the_need": { "type": "string" },
+              "fatal_flaw": { "type": "string" },
+              "strength": { "type": "string" }
+            }
+          },
+          "voice_fingerprint": {
+            "type": "object",
+            "required": ["metaphor_pool", "vocabulary_level", "verbal_tics", "forbidden_phrases", "sentence_rhythm", "dialogue_subtext_tendency"],
+            "properties": {
+              "metaphor_pool": { "type": "string" },
+              "vocabulary_level": { "type": "string", "enum": ["formal", "literary", "vernacular", "technical", "colloquial"] },
+              "verbal_tics": { "type": "array", "items": { "type": "string" } },
+              "forbidden_phrases": { "type": "array", "items": { "type": "string" } },
+              "sentence_rhythm": { "type": "string", "enum": ["short-punchy", "long-flowing", "fragmented", "controlled", "variable"] },
+              "dialogue_subtext_tendency": { "type": "string", "enum": ["deflects", "confesses", "attacks", "performs", "variable"] },
+              "internal_voice_quality": { "type": "string" }
+            }
+          },
+          "relationship_web": {
+            "type": "object",
+            "required": ["relationships"],
+            "properties": {
+              "relationships": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["other_character", "dynamic", "power_balance"],
+                  "properties": {
+                    "other_character": { "type": "string" },
+                    "dynamic": { "type": "string" },
+                    "power_balance": { "type": "string", "enum": ["equal", "dominant", "subordinate"] },
+                    "subtext": { "type": "string" },
+                    "arc_potential": { "type": "string" }
+                  }
+                }
+              }
+            }
+          },
+          "arc_plan": {
+            "type": "object",
+            "required": ["starting_state", "midpoint_crisis", "darkest_moment", "transformation_trigger", "ending_state", "arc_type"],
+            "properties": {
+              "starting_state": { "type": "string" },
+              "midpoint_crisis": { "type": "string" },
+              "darkest_moment": { "type": "string" },
+              "transformation_trigger": { "type": "string" },
+              "ending_state": { "type": "string" },
+              "arc_type": { "type": "string", "enum": ["positive", "negative", "flat", "corruption", "disillusionment"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}

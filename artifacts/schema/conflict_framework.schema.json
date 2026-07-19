@@ -1,0 +1,54 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UE4 Conflict Framework Schema",
+  "description": "Schema for validating the conflict framework artifact in Ultimate Engine 4.0",
+  "type": "object",
+  "required": ["schema_version", "central_opposition", "protagonist_contradiction", "antagonist_function", "escalation_mechanism", "irreversible_choice_points", "stakes_hierarchy"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^4\\.0\\.\\d+$" },
+    "last_updated": { "type": "string" },
+    "central_opposition": { "type": "string" },
+    "protagonist_contradiction": { "type": "string" },
+    "antagonist_function": { "type": "string" },
+    "escalation_mechanism": { "type": "string" },
+    "irreversible_choice_points": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["chapter", "description", "what_is_lost"],
+        "properties": {
+          "chapter": { "type": "integer", "minimum": 0 },
+          "description": { "type": "string" },
+          "what_is_lost": { "type": "string" },
+          "what_is_gained": { "type": "string" }
+        }
+      }
+    },
+    "stakes_hierarchy": {
+      "type": "object",
+      "required": ["personal", "social"],
+      "properties": {
+        "personal": { "type": "string" },
+        "social": { "type": "string" },
+        "universal": { "type": "string" }
+      }
+    },
+    "opposition_dynamics": {
+      "type": "object",
+      "properties": {
+        "primary_opposition": {
+          "type": "object",
+          "required": ["force_a", "force_b"],
+          "properties": {
+            "force_a": { "type": "string" },
+            "force_b": { "type": "string" }
+          }
+        },
+        "secondary_oppositions": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}

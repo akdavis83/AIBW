@@ -1,0 +1,82 @@
+{
+  "engine_version": "4.0.0",
+  "project_metadata": {
+    "title": "",
+    "author": "",
+    "genre": "",
+    "tone": "",
+    "target_audience": "",
+    "target_word_count": 0,
+    "comparable_titles": [],
+    "created_at": "",
+    "updated_at": ""
+  },
+  "writer_profile": {
+    "experience_level": "beginner|intermediate|advanced|professional",
+    "preferred_mode": "architected|discovery",
+    "assistance_level": "minimal|moderate|substantial|maximum|adaptive",
+    "planning_style": "detailed_upfront|emergent|hybrid",
+    "common_challenges": [],
+    "session_goal": ""
+  },
+  "pipeline_status": {
+    "00_the_navigator": "ready",
+    "01_the_archivist": "pending",
+    "02_the_oracle": "pending",
+    "03_the_foundation": "pending",
+    "04_the_soul": "pending",
+    "05_the_blueprint": "pending",
+    "06_the_scribe": "pending",
+    "07_the_librarian": "pending",
+    "08_the_architect": "pending",
+    "09_the_editor": "pending",
+    "10_the_assembler": "pending"
+  },
+  "blueprint_status": {
+    "mode": "architected|discovery",
+    "pass_1_foundation": { "status": "pending", "completion_pct": 0.0 },
+    "pass_2_chapter_mapping": { "status": "pending", "completion_pct": 0.0 },
+    "pass_3_scene_detailing": { "status": "pending", "completion_pct": 0.0 },
+    "pass_4_polish_prep": { "status": "pending", "completion_pct": 0.0 },
+    "overall_completion_pct": 0.0
+  },
+  "chapter_status": {},
+  "artifacts": {
+    "canon_registry": null,
+    "idea_packet": null,
+    "world_bible": null,
+    "character_bible": null,
+    "conflict_framework": null,
+    "plot_structure": null,
+    "rhythm_map": null,
+    "thematic_framework": null,
+    "language_guide": null,
+    "scene_catalog": null,
+    "structural_revision_plan": null,
+    "chapter_plans": [],
+    "quality_reports": [],
+    "revision_drafts": []
+  },
+  "performance_metrics": {
+    "chapters_drafted": 0,
+    "chapters_revised": 0,
+    "total_words_written": 0,
+    "average_continuity_score": 0.0,
+    "average_sensory_score": 0.0,
+    "average_escalation_score": 0.0,
+    "average_theme_score": 0.0,
+    "average_voice_score": 0.0,
+    "average_craftsmanship_score": 0.0,
+    "quality_trend": "insufficient_data",
+    "words_per_session": 0,
+    "chapters_per_week": 0.0
+  },
+  "active_threads": {
+    "foreshadowing_count": 0,
+    "character_arcs_in_progress": [],
+    "active_themes": [],
+    "active_motifs": []
+  },
+  "alerts": [],
+  "change_log": []
+}

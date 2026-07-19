@@ -1,0 +1,24 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "events": [
+    {
+      "id": "EV001",
+      "chapter": 0,
+      "description": "",
+      "causes": [],
+      "effects": [],
+      "characters_involved": [],
+      "confidence": "confirmed|implied",
+      "causal_links": [
+        {
+          "caused_by": "EV000",
+          "confidence": 0.0,
+          "link_description": ""
+        }
+      ]
+    }
+  ],
+  "causal_chains": [],
+  "weak_links": []
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UE4 Canon Registry Schema",
+  "description": "Schema for validating the canon registry artifact in Ultimate Engine 4.0",
+  "type": "object",
+  "required": ["schema_version", "canon_truths", "established_characters", "established_world_rules", "voice_fingerprints"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^4\\.0\\.\\d+$" },
+    "last_updated": { "type": "string" },
+    "canon_truths": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "truth", "confidence"],
+        "properties": {
+          "id": { "type": "string" },
+          "truth": { "type": "string" },
+          "source_reference": { "type": "string" },
+          "confidence": { "type": "string", "enum": ["established", "implied", "assumed"] },
+          "chapter_introduced": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "established_characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "role"],
+        "properties": {
+          "name": { "type": "string" },
+          "role": { "type": "string", "enum": ["protagonist", "antagonist", "supporting", "minor"] },
+          "canon_traits": { "type": "array", "items": { "type": "string" } },
+          "canon_relationships": { "type": "array", "items": { "type": "string" } },
+          "first_appearance": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "established_world_rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "rule", "category"],
+        "properties": {
+          "id": { "type": "string" },
+          "rule": { "type": "string" },
+          "category": { "type": "string", "enum": ["geography", "culture", "economy", "technology", "magic", "social"] },
+          "source_reference": { "type": "string" }
+        }
+      }
+    },
+    "voice_fingerprints": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "metaphor_pool": { "type": "string" },
+          "vocabulary_level": { "type": "string" },
+          "verbal_tics": { "type": "array", "items": { "type": "string" } },
+          "forbidden_phrases": { "type": "array", "items": { "type": "string" } },
+          "prose_rhythm": { "type": "string" },
+          "interiority_balance": { "type": "string" },
+          "image_system_focus": { "type": "string" }
+        }
+      }
+    },
+    "detected_contradictions": { "type": "array" }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "threads": [
+    {
+      "id": "FS001",
+      "setup_description": "",
+      "setup_chapter": 0,
+      "setup_scene": 0,
+      "setup_clarity": "subtle|moderate|prominent",
+      "setup_emotional_weight": "low|medium|high",
+      "payoff_description": "",
+      "payoff_chapter": 0,
+      "payoff_scene": 0,
+      "emotional_payoff_alignment": "weak|adequate|strong",
+      "status": "setup|paid_off|orphaned",
+      "notes": ""
+    }
+  ],
+  "setup_payoff_ratio": 0.0,
+  "orphaned_setups": [],
+  "unforeshadowed_payoffs": []
+}

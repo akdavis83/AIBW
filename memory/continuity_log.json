@@ -1,0 +1,20 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "entries": [
+    {
+      "id": "CL001",
+      "type": "contradiction|plot_hole|inconsistency|unresolved_thread|world_rule_break|character_inconsistency",
+      "description": "",
+      "chapter_detected": 0,
+      "scene_detected": 0,
+      "severity": "critical|major|minor",
+      "status": "open|resolved|accepted_intentional",
+      "resolution": "",
+      "resolved_in_chapter": 0
+    }
+  ],
+  "open_count": 0,
+  "resolved_count": 0,
+  "critical_open": []
+}

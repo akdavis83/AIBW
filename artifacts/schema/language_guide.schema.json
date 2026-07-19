@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UE4 Language Guide Schema",
+  "description": "Schema for validating the language guide artifact in Ultimate Engine 4.0",
+  "type": "object",
+  "required": ["schema_version", "project_voice", "style_rules", "banned_phrases", "preferred_constructions"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^4\\.0\\.\\d+$" },
+    "last_updated": { "type": "string" },
+    "project_voice": {
+      "type": "object",
+      "required": ["diction_level", "sentence_movement", "interiority_balance", "image_system_focus", "tense", "pov_type"],
+      "properties": {
+        "diction_level": { "type": "string", "enum": ["formal", "literary", "vernacular", "technical", "colloquial"] },
+        "sentence_movement": { "type": "string", "enum": ["short-punchy", "long-flowing", "variable", "fragmented"] },
+        "interiority_balance": { "type": "string", "enum": ["heavy_interiority", "balanced", "action_dominant"] },
+        "image_system_focus": { "type": "string", "enum": ["visual", "tactile", "auditory", "olfactory", "gustatory", "mixed"] },
+        "tense": { "type": "string", "enum": ["past", "present"] },
+        "pov_type": { "type": "string", "enum": ["first", "third_limited", "third_omniscient", "second"] },
+        "narrative_distance": { "type": "string", "enum": ["close", "moderate", "distant"] }
+      }
+    },
+    "style_rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["rule", "rationale"],
+        "properties": {
+          "rule": { "type": "string" },
+          "rationale": { "type": "string" },
+          "examples": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "banned_phrases": { "type": "array", "items": { "type": "string" } },
+    "preferred_constructions": { "type": "array", "items": { "type": "string" } },
+    "capitalization_conventions": { "type": "object" },
+    "hyphenation_rules": { "type": "array", "items": { "type": "string" } },
+    "world_specific_terminology": { "type": "object" }
+  }
+}

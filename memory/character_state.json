@@ -1,0 +1,22 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "chapter": 0,
+  "character_states": {
+    "character_name": {
+      "emotional_state": {
+        "primary": "",
+        "secondary": "",
+        "suppressed": ""
+      },
+      "physical_state": "",
+      "location": "",
+      "immediate_motivation": "",
+      "knowledge_cache": [],
+      "active_relationships": {},
+      "arc_progress": 0.0,
+      "lie_reinforced_or_challenged": "neither",
+      "chapter_transformation_note": ""
+    }
+  }
+}

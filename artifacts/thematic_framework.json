@@ -1,0 +1,30 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "primary_theme": "",
+  "secondary_themes": [],
+  "motif_patterns": [
+    {
+      "motif": "",
+      "first_introduction": 0,
+      "planned_appearances": [],
+      "evolution_arc": "",
+      "resolution": ""
+    }
+  ],
+  "thematic_reinforcement_plan": {
+    "through_plot": "",
+    "through_character": "",
+    "through_setting": "",
+    "through_dialogue": "",
+    "through_symbol": ""
+  },
+  "thematic_counterpoints": [
+    {
+      "chapter": 0,
+      "counterpoint": "",
+      "function": "complication|sophistication|irony"
+    }
+  ],
+  "theme_by_chapter_plan": {}
+}

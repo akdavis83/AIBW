@@ -1,0 +1,25 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "project_voice": {
+    "diction_level": "formal|literary|vernacular|technical|colloquial",
+    "sentence_movement": "short-punchy|long-flowing|variable|fragmented",
+    "interiority_balance": "heavy_interiority|balanced|action_dominant",
+    "image_system_focus": "visual|tactile|auditory|olfactory|gustatory|mixed",
+    "tense": "past|present",
+    "pov_type": "first|third_limited|third_omniscient|second",
+    "narrative_distance": "close|moderate|distant"
+  },
+  "style_rules": [
+    {
+      "rule": "",
+      "rationale": "",
+      "examples": []
+    }
+  ],
+  "banned_phrases": [],
+  "preferred_constructions": [],
+  "capitalization_conventions": {},
+  "hyphenation_rules": [],
+  "world_specific_terminology": {}
+}

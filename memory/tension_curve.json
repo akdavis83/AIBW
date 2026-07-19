@@ -1,0 +1,16 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "chapter_tension_data": [
+    {
+      "chapter": 0,
+      "planned_intensity": 0.0,
+      "actual_intensity": 0.0,
+      "emotional_type": "dread|excitement|grief|hope|confusion|tension|relief",
+      "pacing_notes": "",
+      "reader_breathing_point": false
+    }
+  ],
+  "overall_curve_health": "healthy|sagging_middle|rushed_ending|flat|erratic",
+  "tension_warnings": []
+}

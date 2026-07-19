@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UE4 Structural Revision Plan Schema",
+  "description": "Schema for validating the structural revision plan artifact in Ultimate Engine 4.0",
+  "type": "object",
+  "required": ["schema_version", "analysis_timestamp", "mode_detected", "structural_health", "critical_issues", "important_revisions", "enhancements", "revised_pacing_plan"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^4\\.0\\.\\d+$" },
+    "analysis_timestamp": { "type": "string" },
+    "mode_detected": { "type": "string", "enum": ["architected", "discovery", "hybrid"] },
+    "structural_health": {
+      "type": "object",
+      "required": ["pacing_score", "plot_anchor_integrity", "character_arc_integrity", "motivational_logic", "thematic_coherence", "setup_payoff_balance", "overall_structural_score"],
+      "properties": {
+        "pacing_score": { "type": "number", "minimum": 0.0, "maximum": 10.0 },
+        "plot_anchor_integrity": { "type": "number", "minimum": 0.0, "maximum": 10.0 },
+        "character_arc_integrity": { "type": "number", "minimum": 0.0, "maximum": 10.0 },
+        "motivational_logic": { "type": "number", "minimum": 0.0, "maximum": 10.0 },
+        "thematic_coherence": { "type": "number", "minimum": 0.0, "maximum": 10.0 },
+        "setup_payoff_balance": { "type": "number", "minimum": 0.0, "maximum": 10.0 },
+        "overall_structural_score": { "type": "number", "minimum": 0.0, "maximum": 10.0 }
+      }
+    },
+    "critical_issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "dimension", "description", "location", "proposed_solution", "estimated_impact"],
+        "properties": {
+          "id": { "type": "string" },
+          "dimension": { "type": "string", "enum": ["pacing", "plot", "character", "motivation", "theme", "setup_payoff"] },
+          "description": { "type": "string" },
+          "location": {
+            "type": "object",
+            "required": ["chapter", "scene"],
+            "properties": {
+              "chapter": { "type": "integer" },
+              "scene": { "type": "integer" }
+            }
+          },
+          "proposed_solution": { "type": "string" },
+          "estimated_impact": { "type": "string", "enum": ["high", "medium", "low"] }
+        }
+      }
+    },
+    "important_revisions": {
+      "type": "object",
+      "required": ["compression", "expansion", "reordering", "addition"],
+      "properties": {
+        "compression": { "type": "array" },
+        "expansion": { "type": "array" },
+        "reordering": { "type": "array" },
+        "addition": { "type": "array" }
+      }
+    },
+    "enhancements": { "type": "array" },
+    "revised_pacing_plan": { "type": "array" }
+  }
+}

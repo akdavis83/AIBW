@@ -1,0 +1,115 @@
+{
+  "schema_version": "4.0.0",
+  "chapter_number": 0,
+  "analysis_timestamp": "",
+  "mode_detected": "architected|discovery|hybrid",
+  "foundation_scores": {
+    "continuity": {
+      "score": 0.0,
+      "details": {
+        "fact_errors": [],
+        "timeline_violations": [],
+        "character_inconsistencies": [],
+        "world_rule_breaks": [],
+        "terminology_conflicts": []
+      }
+    },
+    "sensory_richness": {
+      "score": 0.0,
+      "details": {
+        "scenes_with_3_plus_senses": 0,
+        "total_scenes": 0,
+        "unexpected_detail_bonus": 0.0,
+        "sensory_distribution": {
+          "sight": 0,
+          "sound": 0,
+          "smell": 0,
+          "taste": 0,
+          "touch": 0
+        }
+      }
+    },
+    "escalation": {
+      "score": 0.0,
+      "details": {
+        "escalation_types_used": [],
+        "meaningful_consequences": 0,
+        "static_tension_instances": [],
+        "pacing_appropriateness": 0.0
+      }
+    },
+    "voice_consistency": {
+      "score": 0.0,
+      "details": {
+        "metaphor_pool_adherence": 0.0,
+        "vocabulary_consistency": 0.0,
+        "dialogue_distinctiveness": 0.0,
+        "subtext_quality": 0.0,
+        "voice_drift_alerts": []
+      }
+    },
+    "thematic_reinforcement": {
+      "score": 0.0,
+      "details": {
+        "theme_presence_consistency": 0.0,
+        "motif_evolution_quality": 0.0,
+        "thematic_integration": 0.0,
+        "counterpoint_utilization": 0.0,
+        "resonance_rating": 0.0
+      }
+    },
+    "craftsmanship": {
+      "score": 0.0,
+      "details": {
+        "show_dont_tell": 0.0,
+        "pacing_variety": 0.0,
+        "paragraph_rhythm": 0.0,
+        "sentence_craft": 0.0,
+        "dialogue_mechanics": 0.0
+      }
+    }
+  },
+  "comparative_analysis": {
+    "vs_chapter_plan": {
+      "purpose_alignment": 0.0,
+      "element_completion": 0.0,
+      "deviation_notes": [],
+      "emergent_strengths": []
+    },
+    "vs_series_average": {
+      "continuity_delta": 0.0,
+      "quality_trajectory": "improving|stable|declining",
+      "outlier_analysis": ""
+    }
+  },
+  "feedback": {
+    "strengths": {
+      "continuity": [],
+      "sensory": [],
+      "escalation": [],
+      "voice": [],
+      "thematic": [],
+      "craft": []
+    },
+    "violations": {
+      "continuity": [],
+      "sensory": [],
+      "escalation": [],
+      "voice": [],
+      "thematic": [],
+      "craft": []
+    },
+    "recommendations": {
+      "immediate": [],
+      "short_term": [],
+      "long_term": [],
+      "experimental": []
+    }
+  },
+  "adaptive_learning": {
+    "writer_patterns_detected": [],
+    "suggested_assistance_adjustment": "",
+    "strength_to_leverage": "",
+    "growth_opportunity": ""
+  }
+}

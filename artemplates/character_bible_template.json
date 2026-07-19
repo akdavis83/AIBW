@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "characters": {
+    "CHARACTER_NAME": {
+      "role": "protagonist|antagonist|supporting|minor",
+      "static_layer": {
+        "archetype": "",
+        "bio": "",
+        "physical_description": "",
+        "traits": [],
+        "the_lie": "",
+        "the_truth": "",
+        "the_wound": "",
+        "the_ghost": "",
+        "the_want": "",
+        "the_need": "",
+        "fatal_flaw": "",
+        "strength": ""
+      },
+      "voice_fingerprint": {
+        "metaphor_pool": "",
+        "vocabulary_level": "formal|literary|vernacular|technical|colloquial",
+        "verbal_tics": [],
+        "forbidden_phrases": [],
+        "sentence_rhythm": "short-punchy|long-flowing|fragmented|controlled",
+        "dialogue_subtext_tendency": "deflects|confesses|attacks|performs",
+        "internal_voice_quality": ""
+      },
+      "relationship_web": {
+        "relationships": [
+          {
+            "other_character": "",
+            "dynamic": "",
+            "power_balance": "equal|dominant|subordinate",
+            "subtext": "",
+            "arc_potential": ""
+          }
+        ]
+      },
+      "arc_plan": {
+        "starting_state": "",
+        "midpoint_crisis": "",
+        "darkest_moment": "",
+        "transformation_trigger": "",
+        "ending_state": "",
+        "arc_type": "positive|negative|flat|corruption|disillusionment"
+      }
+    }
+  }
+}

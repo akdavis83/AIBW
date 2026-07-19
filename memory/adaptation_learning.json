@@ -1,0 +1,17 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "edit_acceptance_rates": {
+    "show_dont_tell": 0.0,
+    "sensory_layering": 0.0,
+    "dialogue_subtext": 0.0,
+    "rhythm_pacing": 0.0,
+    "word_choice": 0.0,
+    "voice_consistency": 0.0
+  },
+  "writer_strengths": [],
+  "writer_growth_areas": [],
+  "preferred_suggestion_style": "",
+  "assistance_level_recommendation": "minimal|moderate|substantial|maximum|adaptive",
+  "session_logs": []
+}

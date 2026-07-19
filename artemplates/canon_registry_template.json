@@ -1,0 +1,42 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "canon_truths": [
+    {
+      "id": "CT001",
+      "truth": "",
+      "source_reference": "",
+      "confidence": "established|implied|assumed",
+      "chapter_introduced": 0
+    }
+  ],
+  "established_characters": [
+    {
+      "name": "",
+      "role": "protagonist|antagonist|supporting|minor",
+      "canon_traits": [],
+      "canon_relationships": [],
+      "first_appearance": 0
+    }
+  ],
+  "established_world_rules": [
+    {
+      "id": "WR001",
+      "rule": "",
+      "category": "geography|culture|economy|technology|magic|social",
+      "source_reference": ""
+    }
+  ],
+  "voice_fingerprints": {
+    "narrator": {
+      "metaphor_pool": "",
+      "vocabulary_level": "",
+      "verbal_tics": [],
+      "forbidden_phrases": [],
+      "prose_rhythm": "",
+      "interiority_balance": "",
+      "image_system_focus": ""
+    }
+  },
+  "detected_contradictions": []
+}

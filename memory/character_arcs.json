@@ -1,0 +1,21 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "arcs": {
+    "character_name": {
+      "arc_type": "positive|negative|flat|corruption|disillusionment",
+      "arc_progress_by_chapter": {},
+      "key_inflection_points": [
+        {
+          "chapter": 0,
+          "event": "",
+          "impact": "minor|moderate|major",
+          "lie_status": "reinforced|challenged|shattered"
+        }
+      ],
+      "lie_challenge_events": [],
+      "transformation_milestones": [],
+      "relationship_evolution": {}
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "central_opposition": "",
+  "protagonist_contradiction": "",
+  "antagonist_function": "",
+  "escalation_mechanism": "",
+  "irreversible_choice_points": [
+    {
+      "chapter": 0,
+      "description": "",
+      "what_is_lost": "",
+      "what_is_gained": ""
+    }
+  ],
+  "stakes_hierarchy": {
+    "personal": "",
+    "social": "",
+    "universal": ""
+  },
+  "opposition_dynamics": {
+    "primary_opposition": { "force_a": "", "force_b": "" },
+    "secondary_oppositions": []
+  }
+}

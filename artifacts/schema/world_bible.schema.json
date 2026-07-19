@@ -1,0 +1,88 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UE4 World Bible Schema",
+  "description": "Schema for validating the world bible artifact in Ultimate Engine 4.0",
+  "type": "object",
+  "required": ["schema_version", "world_profile", "history_timeline", "world_rules"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^4\\.0\\.\\d+$" },
+    "last_updated": { "type": "string" },
+    "world_profile": {
+      "type": "object",
+      "required": ["geography", "culture", "economy", "technology_magic", "hidden_truth"],
+      "properties": {
+        "geography": {
+          "type": "object",
+          "required": ["primary_location", "story_pressure"],
+          "properties": {
+            "primary_location": { "type": "string" },
+            "secondary_locations": { "type": "array", "items": { "type": "string" } },
+            "sensory_texture": { "type": "string" },
+            "story_pressure": { "type": "string" }
+          }
+        },
+        "culture": {
+          "type": "object",
+          "required": ["social_hierarchy", "cultural_values", "taboos"],
+          "properties": {
+            "social_hierarchy": { "type": "string" },
+            "cultural_values": { "type": "array", "items": { "type": "string" } },
+            "taboos": { "type": "array", "items": { "type": "string" } },
+            "daily_life_mechanic": { "type": "string" },
+            "social_texture": { "type": "string" }
+          }
+        },
+        "economy": {
+          "type": "object",
+          "required": ["scarce_resources", "who_controls_resources"],
+          "properties": {
+            "scarce_resources": { "type": "array", "items": { "type": "string" } },
+            "who_controls_resources": { "type": "string" },
+            "economic_pressure_on_protagonist": { "type": "string" }
+          }
+        },
+        "technology_magic": {
+          "type": "object",
+          "required": ["system_rules", "system_costs", "system_limits"],
+          "properties": {
+            "system_name": { "type": "string" },
+            "system_rules": { "type": "array", "items": { "type": "string" } },
+            "system_costs": { "type": "array", "items": { "type": "string" } },
+            "system_limits": { "type": "array", "items": { "type": "string" } },
+            "protagonist_relationship_to_system": { "type": "string" },
+            "escalation_use": { "type": "string" }
+          }
+        },
+        "hidden_truth": { "type": "string" },
+        "era_and_material_texture": { "type": "string" }
+      }
+    },
+    "history_timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["era", "event", "relevance_to_story"],
+        "properties": {
+          "era": { "type": "string" },
+          "event": { "type": "string" },
+          "consequence": { "type": "string" },
+          "relevance_to_story": { "type": "string" }
+        }
+      }
+    },
+    "world_rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "rule", "category"],
+        "properties": {
+          "id": { "type": "string" },
+          "rule": { "type": "string" },
+          "category": { "type": "string", "enum": ["geography", "culture", "economy", "technology", "magic", "social"] },
+          "exceptions": { "type": "array", "items": { "type": "string" } },
+          "violation_consequences": { "type": "string" }
+        }
+      }
+    }
+  }
+}

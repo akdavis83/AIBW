@@ -1,0 +1,23 @@
+{
+  "schema_version": "4.0.0",
+  "analysis_timestamp": "",
+  "mode_detected": "architected|discovery|hybrid",
+  "structural_health": {
+    "pacing_score": 0.0,
+    "plot_anchor_integrity": 0.0,
+    "character_arc_integrity": 0.0,
+    "motivational_logic": 0.0,
+    "thematic_coherence": 0.0,
+    "setup_payoff_balance": 0.0,
+    "overall_structural_score": 0.0
+  },
+  "critical_issues": [],
+  "important_revisions": {
+    "compression": [],
+    "expansion": [],
+    "reordering": [],
+    "addition": []
+  },
+  "enhancements": [],
+  "revised_pacing_plan": []
+}

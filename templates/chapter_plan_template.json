@@ -1,0 +1,99 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "chapter_number": 1,
+  "title": "",
+  "purpose": "What this chapter accomplishes in the larger story",
+  "pov_character": "",
+  "primary_setting": "",
+  "word_count_target": 0,
+  "word_count_actual": 0,
+  "world_elements": {
+    "location": "",
+    "era_and_material_texture": "",
+    "social_texture": "",
+    "social_system_aspect": "",
+    "daily_life_mechanic": "",
+    "hidden_truth_reveal": "",
+    "story_pressure": ""
+  },
+  "character_elements": {
+    "protagonist_core_aspect": "",
+    "protagonist_arc_pressure": "",
+    "central_relationship_dynamic": "",
+    "supporting_cast_role": "",
+    "relationship_web_connection": "",
+    "transformation_trigger": ""
+  },
+  "conflict_elements": {
+    "conflict_thesis_aspect": "",
+    "opposing_forces_dynamic": "",
+    "protagonist_contradiction": "",
+    "relationship_pressure": "",
+    "escalation_logic": "",
+    "irreversible_choice_risk": "",
+    "stakes_level": "low|medium|high|extreme"
+  },
+  "plot_elements": {
+    "plot_advancement": "",
+    "act_position": "setup|rising_action|climax|resolution",
+    "turn_or_reveal": "",
+    "midpoint_connection": "",
+    "setup_for": "",
+    "payoff_of": ""
+  },
+  "rhythm_elements": {
+    "rhythm_phase": "early|middle|late",
+    "emotional_intensity": 1.0,
+    "pacing_notes": "",
+    "tension_change": "rising|falling|plateau|spike",
+    "curiosity_gap": ""
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "goal": "What the POV character wants to achieve",
+      "obstacle": "What prevents immediate success",
+      "complication": "What makes the situation worse",
+      "escalation": "How the conflict intensifies",
+      "decision": "What the character chooses to do",
+      "outcome": "fail_or_partial|success_at_cost|pyrrhic_victory",
+      "consequence_hook": "What problem this creates for later",
+      "key_scene_marker": false,
+      "emotional_turn": "",
+      "narrative_function": "",
+      "aftermath": "",
+      "scene_type": "setup|confrontation|revelation|transition|resolution",
+      "sensory_focus": ["sight", "sound", "smell", "taste", "touch"],
+      "voice_aspect": "",
+      "thematic_connection": "",
+      "character_reveal": "",
+      "catalog_reference": ""
+    }
+  ],
+  "thematic_elements": {
+    "primary_theme_in_chapter": "",
+    "secondary_theme_in_chapter": "",
+    "motif_usage": [],
+    "symbolic_element": "",
+    "thematic_progression": ""
+  },
+  "language_and_style": {
+    "diction_level": "",
+    "sentence_movement": "",
+    "interiority_balance": "",
+    "image_system_focus": "",
+    "dialogue_approach": "",
+    "pacing_devices": []
+  },
+  "metadata": {
+    "version": "4.0.0",
+    "last_updated": "",
+    "pass_completed": [],
+    "completion_percentage": 0.0,
+    "dependencies": [],
+    "blocks": [],
+    "status": "planned|pass1_done|pass2_done|pass3_done|ready_to_draft|drafted|revised|polished",
+    "change_log": []
+  }
+}

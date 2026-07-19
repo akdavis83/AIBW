@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UE4 Thematic Framework Schema",
+  "description": "Schema for validating the thematic framework artifact in Ultimate Engine 4.0",
+  "type": "object",
+  "required": ["schema_version", "primary_theme", "secondary_themes", "motif_patterns", "thematic_reinforcement_plan", "thematic_counterpoints", "theme_by_chapter_plan"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^4\\.0\\.\\d+$" },
+    "last_updated": { "type": "string" },
+    "primary_theme": { "type": "string" },
+    "secondary_themes": { "type": "array", "items": { "type": "string" } },
+    "motif_patterns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["motif", "first_introduction", "evolution_arc"],
+        "properties": {
+          "motif": { "type": "string" },
+          "first_introduction": { "type": "integer", "minimum": 0 },
+          "planned_appearances": { "type": "array", "items": { "type": "integer" } },
+          "evolution_arc": { "type": "string" },
+          "resolution": { "type": "string" }
+        }
+      }
+    },
+    "thematic_reinforcement_plan": {
+      "type": "object",
+      "properties": {
+        "through_plot": { "type": "string" },
+        "through_character": { "type": "string" },
+        "through_setting": { "type": "string" },
+        "through_dialogue": { "type": "string" },
+        "through_symbol": { "type": "string" }
+      }
+    },
+    "thematic_counterpoints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["chapter", "counterpoint", "function"],
+        "properties": {
+          "chapter": { "type": "integer", "minimum": 0 },
+          "counterpoint": { "type": "string" },
+          "function": { "type": "string", "enum": ["complication", "sophistication", "irony"] }
+        }
+      }
+    },
+    "theme_by_chapter_plan": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    }
+  }
+}

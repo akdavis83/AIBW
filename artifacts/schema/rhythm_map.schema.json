@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UE4 Rhythm Map Schema",
+  "description": "Schema for validating the rhythm map artifact in Ultimate Engine 4.0",
+  "type": "object",
+  "required": ["schema_version", "overall_pacing", "emotional_journey", "tension_curve", "reader_breathing_points", "chapter_rhythm_plan"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^4\\.0\\.\\d+$" },
+    "last_updated": { "type": "string" },
+    "overall_pacing": { "type": "string", "enum": ["fast", "moderate", "slow", "variable"] },
+    "emotional_journey": { "type": "string" },
+    "tension_curve": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["chapter", "planned_intensity"],
+        "properties": {
+          "chapter": { "type": "integer", "minimum": 0 },
+          "planned_intensity": { "type": "number", "minimum": 0.0, "maximum": 10.0 },
+          "emotional_type": { "type": "string" },
+          "pacing_notes": { "type": "string" }
+        }
+      }
+    },
+    "reader_breathing_points": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["chapter", "description", "function"],
+        "properties": {
+          "chapter": { "type": "integer", "minimum": 0 },
+          "description": { "type": "string" },
+          "function": { "type": "string", "enum": ["recovery", "false_relief", "quiet_before_storm"] }
+        }
+      }
+    },
+    "chapter_rhythm_plan": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["chapter", "rhythm_phase", "dominant_emotion", "scene_density"],
+        "properties": {
+          "chapter": { "type": "integer", "minimum": 0 },
+          "rhythm_phase": { "type": "string", "enum": ["early", "middle", "late"] },
+          "dominant_emotion": { "type": "string" },
+          "scene_density": { "type": "string", "enum": ["sparse", "moderate", "dense"] },
+          "pacing_note": { "type": "string" }
+        }
+      }
+    }
+  }
+}

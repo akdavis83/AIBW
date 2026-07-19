@@ -1,0 +1,51 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "world_profile": {
+    "geography": {
+      "primary_location": "",
+      "secondary_locations": [],
+      "sensory_texture": "",
+      "story_pressure": ""
+    },
+    "culture": {
+      "social_hierarchy": "",
+      "cultural_values": [],
+      "taboos": [],
+      "daily_life_mechanic": "",
+      "social_texture": ""
+    },
+    "economy": {
+      "scarce_resources": [],
+      "who_controls_resources": "",
+      "economic_pressure_on_protagonist": ""
+    },
+    "technology_magic": {
+      "system_name": "",
+      "system_rules": [],
+      "system_costs": [],
+      "system_limits": [],
+      "protagonist_relationship_to_system": "",
+      "escalation_use": ""
+    },
+    "hidden_truth": "",
+    "era_and_material_texture": ""
+  },
+  "history_timeline": [
+    {
+      "era": "",
+      "event": "",
+      "consequence": "",
+      "relevance_to_story": ""
+    }
+  ],
+  "world_rules": [
+    {
+      "id": "WR001",
+      "rule": "",
+      "category": "geography|culture|economy|technology|magic|social",
+      "exceptions": [],
+      "violation_consequences": ""
+    }
+  ]
+}

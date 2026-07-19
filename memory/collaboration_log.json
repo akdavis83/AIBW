@@ -1,0 +1,20 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "collaboration_enabled": false,
+  "collaborators": [],
+  "entries": [
+    {
+      "id": "CL001",
+      "timestamp": "",
+      "author": "",
+      "type": "comment|suggestion|approval|rejection|branch_note",
+      "artifact_reference": "",
+      "chapter_reference": 0,
+      "content": "",
+      "status": "open|resolved|accepted|rejected"
+    }
+  ],
+  "pending_approvals": [],
+  "experimental_branches": []
+}

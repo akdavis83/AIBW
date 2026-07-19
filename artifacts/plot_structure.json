@@ -1,0 +1,52 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "act_structure": "three_act|four_act|hero_journey|other",
+  "total_target_words": 0,
+  "plot_anchors": {
+    "inciting_incident": {
+      "target_pct": 12,
+      "target_word": 0,
+      "description": "",
+      "irreversibility": "",
+      "status": "planned|drafted|confirmed"
+    },
+    "plot_point_1": {
+      "target_pct": 25,
+      "target_word": 0,
+      "description": "",
+      "irreversibility": "",
+      "status": "planned|drafted|confirmed"
+    },
+    "midpoint": {
+      "target_pct": 50,
+      "target_word": 0,
+      "description": "",
+      "irreversibility": "",
+      "status": "planned|drafted|confirmed"
+    },
+    "plot_point_2": {
+      "target_pct": 75,
+      "target_word": 0,
+      "description": "",
+      "irreversibility": "",
+      "status": "planned|drafted|confirmed"
+    },
+    "climax": {
+      "target_pct": 92,
+      "target_word": 0,
+      "description": "",
+      "irreversibility": "",
+      "status": "planned|drafted|confirmed"
+    },
+    "resolution": {
+      "target_pct": 98,
+      "target_word": 0,
+      "description": "",
+      "irreversibility": "",
+      "status": "planned|drafted|confirmed"
+    }
+  },
+  "major_turns": [],
+  "subplots": []
+}

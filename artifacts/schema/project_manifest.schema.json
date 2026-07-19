@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UE4 Project Manifest Schema",
+  "description": "Schema for validating the project manifest in Ultimate Engine 4.0",
+  "type": "object",
+  "required": ["engine_version", "project_metadata", "pipeline_status"],
+  "properties": {
+    "engine_version": { "type": "string", "pattern": "^4\\.0\\.\\d+$" },
+    "project_metadata": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "author": { "type": "string" },
+        "genre": { "type": "string" },
+        "tone": { "type": "string" },
+        "target_word_count": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "writer_profile": {
+      "type": "object",
+      "properties": {
+        "experience_level": { "type": "string", "enum": ["beginner", "intermediate", "advanced", "professional"] },
+        "preferred_mode": { "type": "string", "enum": ["architected", "discovery"] },
+        "assistance_level": { "type": "string", "enum": ["minimal", "moderate", "substantial", "maximum", "adaptive"] }
+      }
+    },
+    "pipeline_status": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "enum": ["ready", "pending", "in_progress", "completed", "blocked"]
+      }
+    },
+    "blueprint_status": {
+      "type": "object",
+      "properties": {
+        "mode": { "type": "string", "enum": ["architected", "discovery"] },
+        "overall_completion_pct": { "type": "number", "minimum": 0.0, "maximum": 100.0 }
+      }
+    },
+    "performance_metrics": {
+      "type": "object",
+      "properties": {
+        "average_continuity_score": { "type": "number", "minimum": 0.0, "maximum": 10.0 },
+        "average_sensory_score": { "type": "number", "minimum": 0.0, "maximum": 10.0 },
+        "average_escalation_score": { "type": "number", "minimum": 0.0, "maximum": 10.0 },
+        "average_theme_score": { "type": "number", "minimum": 0.0, "maximum": 10.0 }
+      }
+    }
+  }
+}

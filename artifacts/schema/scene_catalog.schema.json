@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UE4 Scene Catalog Schema",
+  "description": "Schema for validating the scene catalog artifact in Ultimate Engine 4.0",
+  "type": "object",
+  "required": ["schema_version", "referenced_patterns", "scene_archetypes", "emotional_beat_templates", "conflict_patterns", "reversal_reveal_templates", "custom_scenes"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^4\\.0\\.\\d+$" },
+    "last_updated": { "type": "string" },
+    "referenced_patterns": { "type": "array" },
+    "scene_archetypes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "description", "structure", "tension_tools", "common_outcomes", "sensory_focus"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "structure": { "type": "array", "items": { "type": "string" } },
+          "tension_tools": { "type": "array", "items": { "type": "string" } },
+          "common_outcomes": { "type": "array", "items": { "type": "string" } },
+          "sensory_focus": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "emotional_beat_templates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "arc", "typical_length"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "arc": { "type": "string" },
+          "typical_length": { "type": "string" }
+        }
+      }
+    },
+    "conflict_patterns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "description", "escalation"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "escalation": { "type": "string" }
+        }
+      }
+    },
+    "reversal_reveal_templates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "setup_requirements", "reveal_beat"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "setup_requirements": { "type": "array", "items": { "type": "string" } },
+          "reveal_beat": { "type": "string" }
+        }
+      }
+    },
+    "custom_scenes": { "type": "array" }
+  }
+}

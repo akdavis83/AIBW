@@ -1,0 +1,101 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "referenced_patterns": [],
+  "scene_archetypes": [
+    {
+      "id": "SA001",
+      "name": "Confrontation Scene",
+      "description": "Two characters in direct opposition, each pursuing incompatible goals",
+      "structure": ["Establish wants", "First exchange (polite)", "Escalation", "Revelation or shift", "New stakes established"],
+      "tension_tools": ["Subtext", "Interrupted dialogue", "Physical tells", "Silence"],
+      "common_outcomes": ["Pyrrhic win", "Loss with new information", "Impasse"],
+      "sensory_focus": ["body language", "voice register shifts", "physical environment as pressure"]
+    },
+    {
+      "id": "SA002",
+      "name": "Revelation Scene",
+      "description": "A truth is discovered that recontextualizes what came before",
+      "structure": ["False security", "Discovery trigger", "Initial denial", "Reality sets in", "Consequence hook"],
+      "tension_tools": ["Dramatic irony", "Pacing contrast (slow build to fast realization)", "Sensory anchoring"],
+      "common_outcomes": ["Character changed", "Plan invalidated", "Alliance shifted"],
+      "sensory_focus": ["what the character notices first", "physical reaction to revelation"]
+    },
+    {
+      "id": "SA003",
+      "name": "Chase or Pursuit Scene",
+      "description": "One force pursues another through space and obstacle",
+      "structure": ["Inciting trigger", "First close call", "Complication (route blocked)", "Desperation choice", "Outcome with consequence"],
+      "tension_tools": ["Short sentences", "Physical geography as antagonist", "Time pressure", "Sensory overwhelm"],
+      "common_outcomes": ["Escape with cost", "Capture", "Partial success"],
+      "sensory_focus": ["sound", "touch", "physical exhaustion", "fleeting sight details"]
+    },
+    {
+      "id": "SA004",
+      "name": "Internal Reckoning Scene",
+      "description": "Character alone or seemingly alone, forced to confront The Lie",
+      "structure": ["Triggering event", "Deflection attempt", "Forced confrontation", "Partial recognition", "Decision or avoidance"],
+      "tension_tools": ["Interiority", "Environmental mirror (setting reflects internal state)", "Memory intrusion"],
+      "common_outcomes": ["Growth step", "Regression reinforced", "Avoidance that costs later"],
+      "sensory_focus": ["close sensory details", "body sensations of distress", "memory-sense overlap"]
+    },
+    {
+      "id": "SA005",
+      "name": "Alliance or Negotiation Scene",
+      "description": "Characters with different agendas attempt to form agreement",
+      "structure": ["Establish asymmetric needs", "Opening offers", "Hidden agenda revealed or concealed", "Compromise or breakdown", "New dynamic established"],
+      "tension_tools": ["Subtext", "What is NOT said", "Power dynamic shifts", "Witness presence"],
+      "common_outcomes": ["Uneasy alliance", "Betrayal seed planted", "Unexpected solidarity"],
+      "sensory_focus": ["eye contact", "gesture and posture", "ambient pressure of location"]
+    }
+  ],
+  "emotional_beat_templates": [
+    {
+      "id": "EB001",
+      "name": "Hope-to-Dread",
+      "arc": "Character achieves apparent goal → revelation that success is actually worse",
+      "typical_length": "scene-level"
+    },
+    {
+      "id": "EB002",
+      "name": "Dread-to-Momentary-Relief",
+      "arc": "High tension → brief respite → new threat established",
+      "typical_length": "scene-level"
+    },
+    {
+      "id": "EB003",
+      "name": "Slow Burn Recognition",
+      "arc": "Character gradually realizes something the reader already suspects",
+      "typical_length": "chapter-level"
+    }
+  ],
+  "conflict_patterns": [
+    {
+      "id": "CP001",
+      "name": "Competing Loyalties",
+      "description": "Character must choose between two people/values they are equally committed to",
+      "escalation": "Stakes for each side increase until choice is unavoidable"
+    },
+    {
+      "id": "CP002",
+      "name": "The Impossible Task",
+      "description": "Character must achieve something that seems structurally impossible",
+      "escalation": "Each attempt reveals new layers of impossibility"
+    }
+  ],
+  "reversal_reveal_templates": [
+    {
+      "id": "RR001",
+      "name": "The Ally Was Enemy",
+      "setup_requirements": ["Ally must perform genuine helpful act", "One unexplained moment of coldness", "Access to necessary information"],
+      "reveal_beat": "Moment of confirmation that recontextualizes all previous help"
+    },
+    {
+      "id": "RR002",
+      "name": "The Plan Was Never Going to Work",
+      "setup_requirements": ["Establish plan logic with apparent soundness", "Plant one overlooked detail early"],
+      "reveal_beat": "Overlooked detail becomes catastrophic"
+    }
+  ],
+  "custom_scenes": []
+}

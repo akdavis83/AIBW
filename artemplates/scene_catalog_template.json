@@ -1,0 +1,41 @@
+{
+  "schema_version": "4.0.0",
+  "last_updated": "",
+  "referenced_patterns": [],
+  "scene_archetypes": [
+    {
+      "id": "SA001",
+      "name": "Confrontation Scene",
+      "description": "Two characters in direct opposition, each pursuing incompatible goals",
+      "structure": ["Establish wants", "First exchange (polite)", "Escalation", "Revelation or shift", "New stakes established"],
+      "tension_tools": ["Subtext", "Interrupted dialogue", "Physical tells", "Silence"],
+      "common_outcomes": ["Pyrrhic win", "Loss with new information", "Impasse"],
+      "sensory_focus": ["body language", "voice register shifts", "physical environment as pressure"]
+    }
+  ],
+  "emotional_beat_templates": [
+    {
+      "id": "EB001",
+      "name": "Hope-to-Dread",
+      "arc": "Character achieves apparent goal → revelation that success is actually worse",
+      "typical_length": "scene-level"
+    }
+  ],
+  "conflict_patterns": [
+    {
+      "id": "CP001",
+      "name": "Competing Loyalties",
+      "description": "Character must choose between two people/values they are equally committed to",
+      "escalation": "Stakes for each side increase until choice is unavoidable"
+    }
+  ],
+  "reversal_reveal_templates": [
+    {
+      "id": "RR001",
+      "name": "The Ally Was Enemy",
+      "setup_requirements": ["Ally must perform genuine helpful act", "One unexplained moment of coldness", "Access to necessary information"],
+      "reveal_beat": "Moment of confirmation that recontextualizes all previous help"
+    }
+  ],
+  "custom_scenes": []
+}
